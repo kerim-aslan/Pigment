@@ -1,0 +1,27 @@
+[package]
+name = "pigment_studio"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[dependencies]
+tessera = { git = "https://github.com/kerim-aslan/Tessera.git" }
+png = "0.18"
+
+[profile.dev]
+opt-level = 2
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.dev.package.fontdue]
+opt-level = 3
+
+[profile.dev.package.naga]
+opt-level = 2
+
+[profile.dev.package.wgpu-core]
+opt-level = 2
+
+[profile.dev.package.wgpu-hal]
+opt-level = 2

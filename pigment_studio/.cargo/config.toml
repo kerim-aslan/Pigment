@@ -1,0 +1,3 @@
+[build]
+# Work around MinGW ld.exe failing on non-ASCII characters in the project path ("ö").
+target-dir = "C:\\cargo_targets\\tessera_paint"
